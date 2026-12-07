@@ -1,0 +1,20 @@
+Cross-browser Testing and Website Optimization
+==============================================
+
+Source PDF pages: 54-55
+
+Experiment 21
+Cross-browser Testing and Website Optimization
+Aim: Check a responsive event webpage in different browsers and screen sizes, then optimize its images, stylesheet
+and video loading.
+Concept: Testing at multiple screen sizes can reveal layout problems. Specifying image dimensions reduces layout
+shifts, loading="lazy" delays off-screen images, and preload="none" avoids loading a video before it is needed.
+Procedure
+• Keep campus-event.jpg, club-photo.jpg and event-video.mp4 in the project folder.
+• Open the page in Chrome, Edge or Firefox.
+• Use the device toolbar to check phone, tablet and desktop widths.
+• Compare the display and note any issue before and after optimization.
+• Use Lighthouse in Developer Tools to review performance and accessibility.
+
+Expected result: The page is prepared for responsive browser testing. Image dimensions, lazy loading and video
+preload settings help improve loading behaviour.

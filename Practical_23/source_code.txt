@@ -1,0 +1,79 @@
+Practical 23 - Maintenance of a Deployed Website
+Source listing transcribed from PDF pages 58-59.
+========================================================================
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title
+- Website</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<h1>My Student Website</h1>
+<p
+| B.E. CSE | Group G11</p>
+</header>
+
+<nav>
+<a href="index.html">Home</a> |
+<a href="about.html">About Me</a>
+</nav>
+
+<main>
+<h2>Latest Update</h2>
+<p>The page content has been reviewed and the navigation links have been
+checked.</p>
+<h2>Current Learning</h2>
+<p>I am practising HTML forms, CSS layouts and basic responsive design.</p>
+</main>
+
+<footer><p>Last updated: December 2026</p></footer>
+</body>
+</html>
+File: about.html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About -
+</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1>About Me</h1></header>
+<main>
+<p>I am a first-year Computer Science and Engineering student.</p>
+<p>This website is a practice project for learning web development.</p>
+Nilesh Chabba
+Nilesh Chabba
+Nilesh Chabba
+
+
+<a href="index.html">Return to Home</a>
+</main>
+</body>
+</html>
+File: style.css
+body {
+font-family: Arial, sans-serif;
+background-color: #f1f5f6;
+color: #263238;
+padding: 2rem;
+line-height: 1.6;
+}
+
+header { border-bottom: 2px solid #b6c5ca; }
+nav { margin: 18px 0; }
+a { color: #315d75; font-weight: bold; }
+img { max-width: 100%; height: auto; }
+
+@media (max-width: 600px) {
+body { padding: 1rem; }
+}
+Note: Maintenance check: [ ] Links checked  [ ] HTML validated  [ ] CSS validated  [ ] Mobile view checked  [ ]
+Changes published

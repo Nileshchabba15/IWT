@@ -1,0 +1,42 @@
+Practical 01 - Client-Server Architecture and HTTP Requests Responses
+Source listing transcribed from PDF pages 3-4.
+========================================================================
+
+Program: Client–Server Architecture The client (the browser) sends a request and the server (a web server)
+sends back a response. • Client: the program that requests a service, such as Chrome, Firefox or Edge. • Server:
+the program that listens for requests and replies, such as Apache, Nginx or Node.js. Steps in loading a web
+page: 1. The user types a URL such as https://example.com in the browser. 2. DNS: the browser converts the
+domain name into an IP address. 3. TCP: the browser connects to the server, on port 80 for HTTP or 443 for
+HTTPS. 4. HTTP request: the browser asks for the page, for example GET /. 5. Processing: the server finds the
+file or runs server-side code, possibly querying a database. 6. HTTP response: the server returns a status code,
+headers and the content (HTML). 7. Rendering: the browser reads the HTML, requests CSS, JS and images, and
+shows the page.
+File: index.html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Client-Server Demo</title>
+</head>
+<body>
+<h1>Client-Server Demo</h1>
+<p>Open Developer Tools (F12), go to the Network tab and click the button.</p>
+<button onclick="sendRequest()">Send HTTP GET Request</button>
+<pre id="result">Waiting...</pre>
+<script>
+function sendRequest() {
+fetch("https://jsonplaceholder.typicode.com/users/1")
+.then(function (response) {
+return response.text().then(function (data) {
+document.getElementById("result").textContent =
+"Status: " + response.status + "\n\n" + data;
+});
+})
+.catch(function (error) {
+document.getElementById("result").textContent = "Error: " + error;
+});
+}
+</script>
+</body>
+</html>
